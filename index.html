@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d15">
+  <meta name="description" content="Salim Akraa — Ingénieur IA R&D, Computer Vision & Deep Learning. Découvrez son parcours, ses compétences et son CV.">
+  <title>Salim Akraa — Computer Vision & AI</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Aller au contenu</a>
+  <header class="header">
+    <div class="nav-shell">
+      <a class="brand" href="#home" aria-label="Salim Akraa — Accueil"><span class="monogram">SA<span>.</span></span><span class="brand-name">Salim Akraa</span></a>
+      <nav class="navigation" id="navigation" aria-label="Navigation principale">
+        <a href="#experience" data-i18n="navExp">Expérience</a>
+        <a href="#expertise" data-i18n="navSkills">Expertise</a>
+        <a href="#education" data-i18n="navEdu">Formation</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="language-switch" role="group" aria-label="Langue / Language">
+          <button type="button" class="selected" data-lang="fr" aria-pressed="true">FR</button><button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn-small nav-cv" id="navPdf" href="assets/CV_Salim_AKRAA_2026.pdf" download><span data-i18n="downloadShort">CV PDF</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Menu"><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="reading-progress" aria-hidden="true"><span id="readProgress"></span></div>
+  </header>
+  <main id="main">
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="signal" aria-hidden="true"></span><span data-i18n="role">Ingénieur IA R&D</span><span class="eyebrow-sep"></span>ShareID</p>
+        <h1>Salim <span>Akraa</span><span class="period">.</span></h1>
+        <h2 class="hero-title">Computer Vision<br><span>& Deep Learning</span></h2>
+        <p class="hero-intro" data-i18n="profile">Je conçois des solutions associant intelligence artificielle et techniques classiques de traitement d’images pour répondre à des problématiques complexes d’analyse visuelle en conditions réelles.</p>
+        <p class="hero-focus" data-i18n="focus">À l’interface de la recherche appliquée et de l’ingénierie, je privilégie la rigueur expérimentale, la compréhension des enjeux métier et l’équilibre entre précision, robustesse et performances en production.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#experience"><span data-i18n="explore">Découvrir mon parcours</span></a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/salim-akraa-86624214b/" target="_blank" rel="noopener noreferrer"><span class="linkedin-mark" aria-hidden="true">in</span> LinkedIn</a>
+        </div>
+      </div>
+      <div class="portrait-block">
+        <div class="portrait-frame" id="portraitFrame">
+          <img src="assets/salim-akraa-v2.webp" width="1254" height="1254" alt="Portrait de Salim Akraa" fetchpriority="high">
+          <div class="portrait-veil" aria-hidden="true"></div>
+          <div class="frame-corner tl"></div><div class="frame-corner tr"></div><div class="frame-corner bl"></div><div class="frame-corner br"></div>
+          <div class="portrait-cross" aria-hidden="true">+</div>
+          <div class="portrait-caption"><span class="caption-line"></span><div><strong>Salim Akraa</strong><small>Paris, France</small></div></div>
+        </div>
+        <div class="portrait-meta"><span data-i18n="based">Basé en Île-de-France</span><span data-i18n="mobility">Mobilité nationale & internationale</span></div>
+      </div>
+      <div class="hero-grid" aria-hidden="true"></div>
+    </section>
+    <div class="container facts" aria-label="Profil en bref">
+      <div class="fact"><strong id="experienceDuration">5 ans 8 mois</strong><span data-i18n="factYears">Chez ShareID depuis avril 2021</span></div>
+      <div class="fact"><strong data-i18n="factMastersValue">2 Masters</strong><span data-i18n="factMasters">Signal, télécommunications & IA</span></div>
+      <div class="fact"><strong>FR · EN · AR</strong><span data-i18n="factLanguages">Français, anglais, arabe</span></div>
+    </div>
+    <section class="section container" id="experience">
+      <div class="section-heading"><div><p class="eyebrow section-kicker" data-i18n="career">Parcours professionnel</p><h2 data-i18n="experienceTitle">De la recherche à la production.</h2></div><p data-i18n="experienceLead">Une expertise complète, depuis la conception des modèles jusqu’à leur intégration et leur fiabilité en conditions réelles.</p></div>
+      <article class="job-panel">
+        <div class="job-top"><div class="company-mark" aria-hidden="true">S<span>.</span></div><div class="job-heading"><h3 data-i18n="jobTitle">Ingénieur R&D Computer Vision</h3><div class="job-company">ShareID <span class="small-dot"></span> Paris, France</div></div><div class="job-date"><strong data-i18n="jobDate">Avril 2021 – Aujourd’hui</strong><span data-i18n="jobContract">CDI depuis octobre 2021</span></div></div>
+        <div id="workGrid" class="work-grid"></div>
+      </article>
+    </section>
+    <section class="section container" id="expertise">
+      <div class="section-heading"><div><p class="eyebrow section-kicker" data-i18n="tech">Expertise technique</p><h2 data-i18n="expertiseTitle">Les outils derrière la vision.</h2></div><p data-i18n="expertiseLead">Explore les architectures, méthodes, frameworks et domaines d’application qui composent mon socle technique.</p></div>
+      <div class="filter-bar" id="filterBar" aria-label="Filtrer les compétences" role="group"></div>
+      <div id="skillGrid" class="skill-grid" aria-live="polite"></div>
+    </section>
+    <section class="section container" id="education">
+      <div class="section-heading"><div><p class="eyebrow section-kicker" data-i18n="academic">Parcours académique</p><h2 data-i18n="educationTitle">Une double formation en Master.</h2></div><p data-i18n="educationLead">Un parcours scientifique construit entre le Maroc et la France, au croisement des mathématiques, du signal et de l’IA.</p></div>
+      <div class="academic-grid">
+        <div class="academic-column"><h3 data-i18n="degrees">Diplômes</h3><div id="educationTimeline" class="timeline"></div></div>
+        <div class="academic-column"><h3 data-i18n="internships">Stages & projets académiques</h3><div id="internshipTimeline" class="timeline"></div></div>
+      </div>
+    </section>
+    <section class="section container" id="about">
+      <div class="personal-grid">
+        <article class="personal-card"><h3 data-i18n="languages">Langues</h3><div class="language-rows" id="languageRows"></div></article>
+        <article class="personal-card"><h3 data-i18n="interests">Centres d’intérêt</h3><div class="interest-row"><span class="mini-icon" aria-hidden="true">≈</span><span data-i18n="swimming">Natation</span></div><div class="interest-row"><span class="mini-icon dice" aria-hidden="true">▦</span><span data-i18n="boardgames">Jeux de société</span></div></article>
+        <article class="personal-card"><h3 data-i18n="mobilityTitle">Mobilité</h3><div class="interest-row"><span class="mini-icon mini-pin" aria-hidden="true">⌖</span><span>Île-de-France</span></div><div class="interest-row"><span class="mini-icon" aria-hidden="true">◎</span><span data-i18n="mobility">Mobilité nationale & internationale</span></div><div class="interest-row"><span class="mini-icon" aria-hidden="true">◇</span><span data-i18n="license">Permis B</span></div></article>
+      </div>
+    </section>
+    <section class="section container contact-section" id="contact">
+      <div class="contact-panel">
+        <div><p class="eyebrow section-kicker" data-i18n="contact">Contact</p><h2 data-i18n="contactTitle">Parlons de vos projets.</h2><p data-i18n="contactLead">Pour échanger sur une opportunité, un projet de R&D ou une collaboration en Computer Vision.</p>
+        <div class="contact-actions"><a class="btn btn-primary" href="mailto:salim.akraa.2@gmail.com" data-i18n="emailMe">Me contacter</a><button type="button" id="copyEmail" class="btn btn-secondary" data-i18n="copyEmail">Copier l’e-mail</button></div><p class="copy-status" id="copyStatus" role="status"></p></div>
+        <div class="contact-info"><a href="mailto:salim.akraa.2@gmail.com"><span data-i18n="emailLabel">E-mail</span><strong>salim.akraa.2@gmail.com</strong></a><a href="tel:+33749001980"><span data-i18n="phoneLabel">Téléphone</span><strong>+33 7 49 00 19 80</strong></a><a href="https://www.linkedin.com/in/salim-akraa-86624214b/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>Salim Akraa</strong></a></div>
+      </div>
+      <div class="download-panel"><div><h3 data-i18n="downloadTitle">CV à télécharger</h3><p data-i18n="downloadLead">Versions française et anglaise au format PDF.</p></div><div class="downloads"><div class="download-group"><strong>FR</strong><a href="assets/CV_Salim_AKRAA_2026.pdf" download>PDF</a></div><div class="download-group"><strong>EN</strong><a href="assets/CV_Salim_AKRAA_2026_EN.pdf" download>PDF</a></div></div></div>
+    </section>
+  </main>
+  <footer class="footer container"><a class="brand" href="#home"><span class="monogram">SA<span>.</span></span><span>Salim Akraa</span></a><span>Computer Vision & Deep Learning</span><a class="back-top" href="#home" data-i18n="top">Retour en haut</a></footer>
+</body>
+</html>
